@@ -34,6 +34,3 @@ while name.lower() !="stop":
 
 for item in students:
     print(item, students[item])
-
-
-
